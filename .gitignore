@@ -1,0 +1,30 @@
+# Visual Studio user state
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.ipch
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+[Ww]in32/
+x64/
+injector/[Dd]ebug/
+injector/[Rr]elease/
+injector/[Ww]in32/
+injector/x64/
+
+# Compiled and intermediate files
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
