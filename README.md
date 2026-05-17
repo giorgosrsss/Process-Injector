@@ -6,7 +6,7 @@ A Windows C++ DLL injector with an ImGui and DirectX 11 interface. It enumerates
 
 ## Demo
 
-<video src="vid.mp4" controls width="100%" title="Process Injector demo"></video>
+https://github.com/user-attachments/assets/540cfd24-4932-47fa-8522-dda4b6fd0d23
 
 If the embedded player does not appear on GitHub, open [vid.mp4](vid.mp4).
 
